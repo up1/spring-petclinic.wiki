@@ -15,3 +15,6 @@ AI agents can automate the process of writing unit and integration tests by anal
 ```
 
 * Use SpringBootTesting
+
+## 3. Spring Boot
+* [Spring Boot Skill](https://github.com/a-pavithraa/springboot-skills-marketplace)
