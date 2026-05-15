@@ -13,9 +13,10 @@ Generate a high-level architecture diagram for this project in Mermaid format
 ```
 AI agents can automate the process of writing unit and integration tests by analyzing your API specifications (Swagger/OpenAPI) and controller logic.
 ```
-
 * Use SpringBootTesting
 
-## 3. Spring Boot
+## 3. Generate [Swagger/OpenAPI document](https://swagger.io/docs/) from controller
+
+## 4. Spring Boot
 * [Spring Boot Skill](https://github.com/a-pavithraa/springboot-skills-marketplace)
 * [Instruction](https://github.com/github/awesome-copilot/blob/main/instructions/springboot.instructions.md)
