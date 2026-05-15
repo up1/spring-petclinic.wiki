@@ -18,3 +18,4 @@ AI agents can automate the process of writing unit and integration tests by anal
 
 ## 3. Spring Boot
 * [Spring Boot Skill](https://github.com/a-pavithraa/springboot-skills-marketplace)
+* [Instruction](https://github.com/github/awesome-copilot/blob/main/instructions/springboot.instructions.md)
